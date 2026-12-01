@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://b4vmp0nv2ssfd"]
+
+[ext_resource type="Script" uid="uid://bek0fu2xy13ee" path="res://scripts/EnemySpawner.cs" id="1_7dq6q"]
+[ext_resource type="PackedScene" uid="uid://cotjwfcdlcftk" path="res://enemy.tscn" id="2_t5nqf"]
+[ext_resource type="Script" uid="uid://2kmdy4le6bqg" path="res://scripts/DragonBuilder.cs" id="3_oms5h"]
+[ext_resource type="Script" uid="uid://bc157dhv5jyvs" path="res://scripts/OrcBuilder.cs" id="4_qbahi"]
+
+[sub_resource type="Gradient" id="Gradient_oms5h"]
+colors = PackedColorArray(0, 0.87058824, 0, 1, 0.19119513, 0.39163196, 0.0441697, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1vivr"]
+gradient = SubResource("Gradient_oms5h")
+
+[node name="GameField" type="Node2D" unique_id=1064120866]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1409537531]
+position = Vector2(541.99994, 276.99997)
+scale = Vector2(19.933323, 12.467215)
+texture = SubResource("GradientTexture2D_1vivr")
+
+[node name="DragonBuilder" type="Node" parent="." unique_id=2014081710]
+script = ExtResource("3_oms5h")
+metadata/_custom_type_script = "uid://2kmdy4le6bqg"
+
+[node name="OrcBuilder" type="Node" parent="." unique_id=1576659400]
+script = ExtResource("4_qbahi")
+metadata/_custom_type_script = "uid://bc157dhv5jyvs"
+
+[node name="EnemySpawner" type="Node2D" parent="." unique_id=1582266053 node_paths=PackedStringArray("builders")]
+position = Vector2(528, 292)
+script = ExtResource("1_7dq6q")
+builders = [NodePath("../OrcBuilder"), NodePath("../DragonBuilder")]
+enemyScene = ExtResource("2_t5nqf")
+metadata/_custom_type_script = "uid://bek0fu2xy13ee"
