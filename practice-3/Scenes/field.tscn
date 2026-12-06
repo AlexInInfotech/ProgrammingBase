@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ualcank21dsv"]
 
 [ext_resource type="PackedScene" uid="uid://7neanubrmvlo" path="res://Scenes/enemy.tscn" id="1_s2mji"]
-[ext_resource type="PackedScene" uid="uid://osfbs11awpbu" path="res://Core.tscn" id="4_fir65"]
+[ext_resource type="PackedScene" uid="uid://osfbs11awpbu" path="res://Scenes/Core.tscn" id="4_fir65"]
 [ext_resource type="PackedScene" uid="uid://cc3hocqbpr68v" path="res://Scenes/freeze_tower.tscn" id="4_s1lr2"]
 [ext_resource type="PackedScene" uid="uid://cs3rg3wx0bvkt" path="res://Scenes/player.tscn" id="5_fir65"]
 [ext_resource type="PackedScene" uid="uid://dyqh6jhnqhc6l" path="res://Scenes/dog.tscn" id="5_fxj5q"]
