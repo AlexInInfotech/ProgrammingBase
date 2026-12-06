@@ -61,7 +61,7 @@ texture = SubResource("GradientTexture2D_v5gy4")
 [node name="Player" parent="." unique_id=1385566356 instance=ExtResource("1_wtcfe")]
 light_mask = 3
 visibility_layer = 3
-position = Vector2(-471, 84.500015)
+position = Vector2(-461, 90.500015)
 scale = Vector2(1.2459242, -1.6465018)
 collision_mask = 7
 jumpForce = 870.0

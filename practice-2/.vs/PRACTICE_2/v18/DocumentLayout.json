@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\ProgrammingBase\\practice-2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\spike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\spike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\damagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\damagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\rock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\rock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\damagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\damagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scenes\\platform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,10 +35,6 @@
       "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\damagindobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|c:\\programmingbase\\practice-2\\scripts\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6CCE1556-E6A1-4E64-BDB8-4FB85BB1A7A9}|practice_2.csproj|solutionrelative:scripts\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -58,11 +54,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Damagable.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Damagable.cs",
               "RelativeDocumentMoniker": "Scripts\\Damagable.cs",
@@ -88,19 +84,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Spike.cs",
-              "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Spike.cs",
-              "RelativeDocumentMoniker": "Scripts\\Spike.cs",
-              "ToolTip": "C:\\ProgrammingBase\\practice-2\\Scripts\\Spike.cs*",
-              "RelativeToolTip": "Scripts\\Spike.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T16:24:20.365Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Bat.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Bat.cs",
@@ -109,8 +92,7 @@
               "RelativeToolTip": "Scripts\\Bat.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T16:06:14.014Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-18T16:06:14.014Z"
             },
             {
               "$type": "Document",
@@ -122,8 +104,7 @@
               "RelativeToolTip": "Scenes\\Platform.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T16:04:19.469Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-18T16:04:19.469Z"
             },
             {
               "$type": "Document",
@@ -135,12 +116,11 @@
               "RelativeToolTip": "Scripts\\MovingObject.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T15:58:38.229Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-18T15:58:38.229Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "Player.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Player.cs",
               "RelativeDocumentMoniker": "Scripts\\Player.cs",
@@ -164,7 +144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 8,
               "Title": "Dog.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Dog.cs",
               "RelativeDocumentMoniker": "Scripts\\Dog.cs",
@@ -176,15 +156,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "Field.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Field.cs",
               "RelativeDocumentMoniker": "Scripts\\Field.cs",
               "ToolTip": "C:\\ProgrammingBase\\practice-2\\Scripts\\Field.cs",
               "RelativeToolTip": "Scripts\\Field.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAwwDIAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T15:51:05.082Z"
+              "WhenOpened": "2026-10-18T15:51:05.082Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -200,7 +181,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "Enemy.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-2\\Scripts\\Enemy.cs",
               "RelativeDocumentMoniker": "Scripts\\Enemy.cs",
