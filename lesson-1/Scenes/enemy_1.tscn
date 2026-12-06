@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://7o47ludhfin5"]
 
-[ext_resource type="Script" uid="uid://vivv6lfyyv3i" path="res://enemy_1.gd" id="1_mbxyh"]
-[ext_resource type="Texture2D" uid="uid://cxaxjlj4t3trp" path="res://Group 259.png" id="1_pjquw"]
+[ext_resource type="Texture2D" uid="uid://cxaxjlj4t3trp" path="res://Sprites/Group 259.png" id="1_0a874"]
+[ext_resource type="Script" uid="uid://vivv6lfyyv3i" path="res://Scripts/enemy_1.gd" id="2_lssre"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1vivr"]
 size = Vector2(195.13724, 164.01544)
@@ -9,8 +9,8 @@ size = Vector2(195.13724, 164.01544)
 [node name="Enemy1" type="Sprite2D" unique_id=2085515700]
 position = Vector2(1.0000019, -1.9073486e-06)
 scale = Vector2(0.33721864, 0.35042372)
-texture = ExtResource("1_pjquw")
-script = ExtResource("1_mbxyh")
+texture = ExtResource("1_0a874")
+script = ExtResource("2_lssre")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1483046641]
 collision_layer = 7

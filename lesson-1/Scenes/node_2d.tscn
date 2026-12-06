@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://grdk6f2lsktc"]
 
-[ext_resource type="Script" uid="uid://c2qbqq2d0bdl2" path="res://Scene.gd" id="1_wtcfe"]
-[ext_resource type="Texture2D" uid="uid://b7qqvu0w3fkle" path="res://image 32.png" id="2_0e48y"]
-[ext_resource type="PackedScene" uid="uid://ctr6k6t48uopt" path="res://hillka.tscn" id="3_epypp"]
-[ext_resource type="PackedScene" uid="uid://6qjtuo4pw1am" path="res://spike.tscn" id="4_0hol4"]
+[ext_resource type="Script" uid="uid://c2qbqq2d0bdl2" path="res://Scripts/Scene.gd" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://b7qqvu0w3fkle" path="res://Sprites/image 32.png" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://ctr6k6t48uopt" path="res://Scenes/hillka.tscn" id="3_epypp"]
+[ext_resource type="PackedScene" uid="uid://6qjtuo4pw1am" path="res://Scenes/spike.tscn" id="4_0hol4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1vivr"]
 size = Vector2(96, 827.625)

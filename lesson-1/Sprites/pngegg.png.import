@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l0l1qycqw73x"
-path="res://.godot/imported/Vector 266.png-22effee7b7b826c4009b08e30fd99a82.ctex"
+uid="uid://dsnn8af44cv3b"
+path="res://.godot/imported/pngegg.png-977b0b59d76733ed606d8f5645033a75.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Vector 266.png"
-dest_files=["res://.godot/imported/Vector 266.png-22effee7b7b826c4009b08e30fd99a82.ctex"]
+source_file="res://Sprites/pngegg.png"
+dest_files=["res://.godot/imported/pngegg.png-977b0b59d76733ed606d8f5645033a75.ctex"]
 
 [params]
 

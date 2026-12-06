@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://6qjtuo4pw1am"]
 
-[ext_resource type="Texture2D" uid="uid://cn16he3noduna" path="res://Group 260.png" id="1_8ryga"]
-[ext_resource type="Script" uid="uid://32hpxcdiikx7" path="res://spike.gd" id="2_7k7bx"]
+[ext_resource type="Texture2D" uid="uid://cn16he3noduna" path="res://Sprites/Group 260.png" id="1_8ryga"]
+[ext_resource type="Script" uid="uid://32hpxcdiikx7" path="res://Scripts/spike.gd" id="2_7k7bx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8vrlf"]
 size = Vector2(109, 85)

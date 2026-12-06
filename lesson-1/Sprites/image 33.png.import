@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cn16he3noduna"
-path="res://.godot/imported/Group 260.png-4107cb23b47d99bc15df7f9d13c20f14.ctex"
+uid="uid://bkd3l8i7a2k55"
+path="res://.godot/imported/image 33.png-a9993887f4e6cc6713c6ee2b39539195.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Group 260.png"
-dest_files=["res://.godot/imported/Group 260.png-4107cb23b47d99bc15df7f9d13c20f14.ctex"]
+source_file="res://Sprites/image 33.png"
+dest_files=["res://.godot/imported/image 33.png-a9993887f4e6cc6713c6ee2b39539195.ctex"]
 
 [params]
 
