@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b01n4br84p1p0"]
+
+[ext_resource type="Script" uid="uid://cf337ljjp1k5a" path="res://scripts/Key.cs" id="1_gp5im"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tpwpp"]
+radius = 0.12158203
+height = 0.64762115
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gp5im"]
+albedo_color = Color(1, 1, 0.20784314, 1)
+emission_enabled = true
+emission = Color(0.49647278, 0.36756364, 0, 1)
+emission_energy_multiplier = 7.36
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_1vivr"]
+material = SubResource("StandardMaterial3D_gp5im")
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1523313407]
+script = ExtResource("1_gp5im")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=493575985]
+transform = Transform3D(1, 0, 0, 0, -0.01307991, 0.99991447, 0, -0.99991447, -0.01307991, -0.013532558, 0.039844878, 0.021038603)
+shape = SubResource("CapsuleShape3D_tpwpp")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1490089943]
+transform = Transform3D(0.10304263, 0, 0, 0, 0.013707421, 0, 0, 0, 0.51995903, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_1vivr")

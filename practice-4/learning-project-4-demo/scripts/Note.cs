@@ -3,10 +3,11 @@ using System;
 [GlobalClass]
 public partial class Note : StaticBody3D, ICollectable, IReadable
 {
-	[Export]string name;
+    [Export] public string hoverText { get; set; } = "Прочитать записку";
+    [Export] public string name { get; set; }
     [Export] string text;
     [Export]CanvasLayer layer;
-    bool isOpen = false;
+    public bool isOpen { get; private set; } = false;
 
     public void Interact() {
         if (!isOpen)
@@ -22,6 +23,6 @@ public partial class Note : StaticBody3D, ICollectable, IReadable
         label.Text = text;
     }
     public void Close() { layer.Visible = false; Collect(); }
-    public void Collect() { QueueFree(); }
+    public void Collect() { NoteManager.NoteIsFound(); QueueFree(); }
 
 }

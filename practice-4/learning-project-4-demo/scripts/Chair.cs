@@ -6,10 +6,6 @@ public partial class Chair : StaticBody3D, IDamagable
 {
     [Export] float health;
     [Export] AnimationPlayer animation;
-    public void Interact()
-    {
-      
-    }
     public void ReceiveDamage(float damage)
     {
         health -= damage;

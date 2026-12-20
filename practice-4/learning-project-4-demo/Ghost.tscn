@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://cv2k1b3y78c16"]
+
+[ext_resource type="Script" uid="uid://bnn11yrcp48vv" path="res://scripts/MoveComponent.cs" id="1_d6xk1"]
+[ext_resource type="Script" uid="uid://cmy228202ou3k" path="res://scripts/Ghost.cs" id="1_ff2av"]
+[ext_resource type="Script" uid="uid://txwnv1thdjci" path="res://scripts/VisibilityComponent.cs" id="2_ff2av"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8vrlf"]
+transparency = 1
+no_depth_test = true
+albedo_color = Color(1, 0.34509805, 0.14509805, 0.3254902)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_1vivr"]
+material = SubResource("StandardMaterial3D_8vrlf")
+radius = 0.3100586
+height = 1.9213867
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ff2av"]
+radius = 0.88964844
+height = 2.2963257
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d6xk1"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8vrlf"]
+radius = 5.6174827
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1vivr"]
+radius = 0.98468643
+
+[node name="Ghost" type="CharacterBody3D" unique_id=1323893722 node_paths=PackedStringArray("MoveComp", "VisibilityComp", "GhostMesh", "AttackArea", "PatrolPoints")]
+collision_mask = 0
+script = ExtResource("1_ff2av")
+MoveComp = NodePath("MoveComponent")
+VisibilityComp = NodePath("VisibilityComponent")
+GhostMesh = NodePath("MeshInstance3D")
+AttackArea = NodePath("AttackArea")
+PatrolPoints = []
+Damage = 20.0
+AttackDelay = 0.5
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1228185934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03930664, 0)
+mesh = SubResource("CapsuleMesh_1vivr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=417094775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.08407593, 0)
+shape = SubResource("CapsuleShape3D_ff2av")
+
+[node name="MoveComponent" type="Node" parent="." unique_id=2020836489]
+script = ExtResource("1_d6xk1")
+speed = 0.5
+stopRadius = 1.0
+metadata/_custom_type_script = "uid://bnn11yrcp48vv"
+
+[node name="VisibilityComponent" type="Area3D" parent="." unique_id=446891670 node_paths=PackedStringArray("LineOfSightShape", "moveComponent")]
+script = ExtResource("2_ff2av")
+LineOfSightShape = NodePath("ShapeCast3D")
+moveComponent = NodePath("../MoveComponent")
+metadata/_custom_type_script = "uid://txwnv1thdjci"
+
+[node name="ShapeCast3D" type="ShapeCast3D" parent="VisibilityComponent" unique_id=672557569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("SphereShape3D_d6xk1")
+max_results = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="VisibilityComponent" unique_id=748498961]
+shape = SubResource("SphereShape3D_8vrlf")
+
+[node name="AttackArea" type="Area3D" parent="." unique_id=730029350]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AttackArea" unique_id=1355496038]
+shape = SubResource("SphereShape3D_1vivr")

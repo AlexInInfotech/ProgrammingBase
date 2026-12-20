@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://xm3tde032do5"]
 
 [ext_resource type="Script" uid="uid://dyq12aj7s6o1h" path="res://scripts/Player.cs" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://odnkpgel8s8p" path="res://scripts/NoteManager.cs" id="2_g2els"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_1vivr"]
 radius = 0.037597656
@@ -30,12 +31,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6844686, 0)
 shape = SubResource("CapsuleShape3D_1vivr")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1532591135]
-
-[node name="LabelNotes" type="Label" parent="CanvasLayer" unique_id=69523275]
-offset_right = 80.0
-offset_bottom = 34.0
-theme_override_font_sizes/font_size = 24
-text = "Notes:"
+script = ExtResource("2_g2els")
 
 [node name="LabelItemsNumber" type="Label" parent="CanvasLayer" unique_id=1946616553]
 offset_left = 80.0
@@ -43,6 +39,12 @@ offset_right = 192.0
 offset_bottom = 34.0
 theme_override_font_sizes/font_size = 24
 text = "0"
+
+[node name="LabelNotes" type="Label" parent="CanvasLayer" unique_id=69523275]
+offset_right = 80.0
+offset_bottom = 34.0
+theme_override_font_sizes/font_size = 24
+text = "Notes:"
 
 [node name="CameraLabel" type="Label" parent="CanvasLayer" unique_id=566210834]
 anchors_preset = -1
@@ -57,3 +59,38 @@ offset_bottom = -26.0
 theme_override_font_sizes/font_size = 24
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="WinScreen" type="Control" parent="CanvasLayer" unique_id=1417138996]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="ColorRect" parent="CanvasLayer/WinScreen" unique_id=1722544658]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.503
+anchor_top = 0.50200003
+anchor_right = 0.503
+anchor_bottom = 0.50200003
+offset_left = -20.12
+offset_top = -20.080002
+offset_right = 1137.88
+offset_bottom = 630.92
+color = Color(0.08468992, 0.08468992, 0.08468992, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/WinScreen" unique_id=857938432]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 419.0
+offset_top = 229.0
+offset_right = 732.0
+offset_bottom = 592.0
+theme_override_font_sizes/normal_font_size = 32
+text = "ПОБЕДААААА!!!!!"
+fit_content = true

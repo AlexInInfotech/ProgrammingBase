@@ -4,38 +4,91 @@
 [ext_resource type="PackedScene" uid="uid://dcsq5meq6fplu" path="res://resources/apartment_baked/apartment__baked.glb" id="1_ulcgi"]
 [ext_resource type="PackedScene" uid="uid://bk2ogo5xb7kla" path="res://scenes/Door.tscn" id="3_4msxo"]
 [ext_resource type="PackedScene" uid="uid://j6rjbh68rupx" path="res://scenes/Furniture.tscn" id="4_5fb3c"]
+[ext_resource type="Script" uid="uid://ou3ms27aq53d" path="res://scripts/LockedDoor.cs" id="4_7182s"]
 [ext_resource type="PackedScene" uid="uid://3py41yo5r2kj" path="res://scenes/Note.tscn" id="5_gjmho"]
+[ext_resource type="PackedScene" uid="uid://dnm3pqn2sib8j" path="res://Book.tscn" id="6_t7and"]
+[ext_resource type="PackedScene" uid="uid://b01n4br84p1p0" path="res://Key.tscn" id="7_ruw3y"]
+[ext_resource type="Script" uid="uid://dri2qj7887mrm" path="res://scripts/LockedBook.cs" id="8_tpwpp"]
+[ext_resource type="PackedScene" uid="uid://cv2k1b3y78c16" path="res://Ghost.tscn" id="10_7ftgl"]
 
 [node name="Node3D" type="Node3D" unique_id=743209400]
 
-[node name="CharacterBody3D" parent="." unique_id=4254125 instance=ExtResource("1_1kc1q")]
+[node name="Ghost" parent="." unique_id=1323893722 node_paths=PackedStringArray("PatrolPoints") instance=ExtResource("10_7ftgl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.291815, 0.726951, 0)
+PatrolPoints = [NodePath("../Marker3D"), NodePath("../Marker3D2"), NodePath("../Marker3D3"), NodePath("../Marker3D4")]
+
+[node name="Player" parent="." unique_id=4254125 groups=["Player"] instance=ExtResource("1_1kc1q")]
 MouseSensitivity = 0.006
 
 [node name="Apartment" type="Node3D" parent="." unique_id=231299832]
 
 [node name="Sketchfab_Scene" parent="Apartment" unique_id=1365537174 instance=ExtResource("1_ulcgi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.708, 0, -1.626)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.706025, 0, -1.6262989)
 
 [node name="Sketchfab_Scene2" parent="Apartment" unique_id=991430406 instance=ExtResource("1_ulcgi")]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7.196, 0, 8.515)
 
 [node name="Door" parent="Apartment" unique_id=1234180736 instance=ExtResource("3_4msxo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.467635, -0.1448721, 3.439405)
+transform = Transform3D(1, 0, 0, 0, 1.0880469, 0, 0, 0, 1, 6.467635, -0.1448721, 3.439405)
 
 [node name="Door2" parent="Apartment" unique_id=1925159137 instance=ExtResource("3_4msxo")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.620546, -0.13929346, 5.0956354)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.0780504, 0, 1, 0, -4.371139e-08, 7.620546, -0.09297612, 5.0956354)
+script = ExtResource("4_7182s")
+keyName = "DoorKey2"
+UnlockedDoorText = "Взаимодействовать с дверью"
+LockedDoorText = "Запертая дверь"
 
 [node name="Door3" parent="Apartment" unique_id=1035501430 instance=ExtResource("3_4msxo")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.0202302, 0, 1, 0, -4.371139e-08, 5.299616, -0.08362535, 1.8285012)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.0585994, 0, 1, 0, -4.371139e-08, 5.299616, -0.08362535, 1.8285012)
+script = ExtResource("4_7182s")
+keyName = "DoorKey"
+UnlockedDoorText = "Взаимодействовать с дверью"
+LockedDoorText = "Запертая дверь"
 
 [node name="Furniture" parent="Apartment" unique_id=1017168259 instance=ExtResource("4_5fb3c")]
 transform = Transform3D(-0.00012227893, 0, -0.40358645, 0, 0.40358648, 0, 0.40358645, 0, -0.00012227893, 1.7340853, 0.010460228, 1.3210508)
+
+[node name="Furniture7" parent="Apartment" unique_id=344152674 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.40347108, 0, -0.009649487, 0, 0.40358648, 0, 0.009649487, 0, 0.40347108, 4.5505576, 0.010460228, 3.0337267)
+
+[node name="Furniture8" parent="Apartment" unique_id=903044130 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.02384685, 0, -0.40288132, 0, 1.6886843, 0, 0.40288132, 0, 0.02384685, 5.871863, 0.032044023, 8.517058)
+
+[node name="Furniture6" parent="Apartment" unique_id=1500859083 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(1.0916568, 0, 0.007880788, 0, 0.93066114, 0, -0.02533874, 0, 0.33952424, 3.664376, 0.010460228, 0.5677133)
 
 [node name="Furniture2" parent="Apartment" unique_id=1337415331 instance=ExtResource("4_5fb3c")]
 transform = Transform3D(-0.00012227893, 0, -0.40358645, 0, 0.40358648, 0, 0.40358645, 0, -0.00012227893, 1.7340853, 0.010460228, 2.5785155)
 
 [node name="Furniture3" parent="Apartment" unique_id=2125875114 instance=ExtResource("4_5fb3c")]
 transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 0.17324328, 0.010460228, 3.0857975)
+
+[node name="Furniture9" parent="Apartment" unique_id=641447766 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 9.614754, 0.010460228, 3.2140577)
+
+[node name="Furniture10" parent="Apartment" unique_id=154153868 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 8.394564, 0.010460228, 3.2173743)
+
+[node name="Furniture11" parent="Apartment" unique_id=1999042365 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 8.396675, 0.010460228, 3.9940362)
+
+[node name="Furniture12" parent="Apartment" unique_id=348570333 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 9.684269, 0.010460228, 3.9905362)
+
+[node name="Furniture13" parent="Apartment" unique_id=1658244161 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 9.690692, 0.010460228, 6.3535953)
+
+[node name="Furniture14" parent="Apartment" unique_id=1244943317 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 11.385675, 0.010460228, 6.200135)
+
+[node name="Furniture15" parent="Apartment" unique_id=988120173 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 11.384066, 0.010460228, 5.607763)
+
+[node name="Furniture16" parent="Apartment" unique_id=620165676 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 11.382615, 0.010460228, 5.074303)
+
+[node name="Furniture17" parent="Apartment" unique_id=487358595 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, 11.381198, 0.010460228, 4.552921)
 
 [node name="Furniture4" parent="Apartment" unique_id=1551575922 instance=ExtResource("4_5fb3c")]
 transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.0010970338, 0, -0.40358496, -1.1833333, 0.010460228, 3.0857975)
@@ -45,3 +98,71 @@ transform = Transform3D(-0.40358496, 0, -0.0010970338, 0, 0.40358648, 0, 0.00109
 
 [node name="Note" parent="Apartment" unique_id=326986680 instance=ExtResource("5_gjmho")]
 transform = Transform3D(-0.09086948, 0, 0.9958628, 0, 1, 0, -0.9958628, 0, -0.09086948, 0, 1.0990968, 3.0603876)
+text = "Уничтожай ящики и избегай призрака"
+
+[node name="Note2" parent="Apartment" unique_id=378822659 instance=ExtResource("5_gjmho")]
+transform = Transform3D(0.025491834, 0, -0.999675, 0, 1, 0, 0.999675, 0, 0.025491834, 3.1023858, 0.42036146, 0.5902673)
+text = "ЕЩЕ НИКТО НЕ ВЫБИРАЛСЯ ЖИВЫМ"
+
+[node name="Note3" parent="Apartment" unique_id=518419031 instance=ExtResource("5_gjmho")]
+transform = Transform3D(0.004180247, 0, 0.99999124, 0, 1, 0, -0.99999124, 0, 0.004180247, 4.631408, 0.42036146, 3.1412637)
+text = "Смотри ВНИМАТЕЛЬНЕЕ"
+
+[node name="Note4" parent="Apartment" unique_id=772196914 instance=ExtResource("5_gjmho")]
+transform = Transform3D(0.9995163, 0, 0.031098843, 0, 1, 0, -0.031098843, 0, 0.9995163, 5.8787084, 1.1021802, 8.86886)
+text = "Не торопись, все равно умрешь"
+
+[node name="Note5" parent="Apartment" unique_id=1365611603 instance=ExtResource("5_gjmho")]
+transform = Transform3D(0.9995163, 0, 0.031098843, 0, 1, 0, -0.031098843, 0, 0.9995163, 8.183951, 0.26334113, 3.9715042)
+text = "я..... я почти собрал.... чуть чуть не хватило"
+
+[node name="Note6" parent="Apartment" unique_id=1533486159 instance=ExtResource("5_gjmho")]
+transform = Transform3D(-0.040584296, 0, -0.9991761, 0, 1, 0, 0.9991761, 0, -0.040584296, 11.620438, 1.262127, 2.3251956)
+text = "перед сессией прыгать сюда"
+
+[node name="Note7" parent="Apartment" unique_id=1868589043 instance=ExtResource("5_gjmho")]
+transform = Transform3D(-0.64505243, 0, 0.7641382, 0, 1, 0, -0.7641382, 0, -0.64505243, 7.150094, 1.8846282, -1.2077098)
+text = "Поставьте баллы ПЖ"
+
+[node name="Note8" parent="Apartment" unique_id=217944109 instance=ExtResource("5_gjmho")]
+transform = Transform3D(0.73101395, 0, 0.6823625, 0, 1, 0, -0.6823625, 0, 0.73101395, 0.39446974, 1.8846282, 4.5266595)
+text = "ПСЖ"
+
+[node name="Book" parent="Apartment" unique_id=1697004249 instance=ExtResource("6_t7and")]
+transform = Transform3D(-0.99994123, 0, 0.010843629, 0, 1, 0, -0.010843629, 0, -0.99994123, -2.6618943, 0.29249078, 3.2793756)
+script = ExtResource("8_tpwpp")
+keyName = "BookKey"
+UnlockedText = "Прочитать книгу"
+LockedText = "Книга закрыта на ключ"
+
+[node name="Book2" parent="Apartment" unique_id=258359884 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.998664, 0, 0.051675245, 0, 1, 0, -0.051675245, 0, 0.998664, 10.271389, 1.111834, 7.0533123)
+text = "КНИГА В РАКОВИНЕ"
+
+[node name="Book3" parent="Apartment" unique_id=1640503698 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.133753, 0, 0.9910148, 0, 1, 0, -0.9910148, 0, 0.133753, 5.6713843, 1.111834, 8.085227)
+text = "Не оборачивайся"
+
+[node name="DoorKey" parent="Apartment" unique_id=1523313407 instance=ExtResource("7_ruw3y")]
+transform = Transform3D(1, 0, 0, 0, 2.00575, 0, 0, 0, 1, 1.8153201, 0.041816626, 1.5320297)
+name = "DoorKey"
+
+[node name="DoorKey2" parent="Apartment" unique_id=434803392 instance=ExtResource("7_ruw3y")]
+transform = Transform3D(1, 0, 0, 0, 2.00575, 0, 0, 0, 1, 11.314615, 0.041816626, 5.986649)
+name = "DoorKey2"
+
+[node name="BookKey" parent="Apartment" unique_id=97759944 instance=ExtResource("7_ruw3y")]
+transform = Transform3D(1, 0, 0, 0, 2.00575, 0, 0, 0, 1, 7.886861, 0.041816626, -1.6376989)
+name = "BookKey"
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=760405233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.791676, 0, 1.4475379)
+
+[node name="Marker3D2" type="Marker3D" parent="." unique_id=1661742095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.791676, 0, 5.39727)
+
+[node name="Marker3D3" type="Marker3D" parent="." unique_id=405643749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6200132, 0, 5.39727)
+
+[node name="Marker3D4" type="Marker3D" parent="." unique_id=1860095213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.933595, 0, 5.39727)

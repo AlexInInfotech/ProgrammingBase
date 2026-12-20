@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\ProgrammingBase\\practice-3\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\visibilitycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\visibilitycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\movecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\movecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\shootcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\shootcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,10 +39,6 @@
       "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\playermoving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\visibilitycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\visibilitycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\freezecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\freezecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -49,10 +53,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\healthcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\healthcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\movecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|solutionrelative:scripts\\movecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BFA75CA9-AA87-458E-B37E-12DD5C6ADFD7}|Practice_3.csproj|c:\\programmingbase\\practice-3\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,32 +74,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "MetallManager.cs",
-              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\MetallManager.cs",
-              "RelativeDocumentMoniker": "Scripts\\MetallManager.cs",
-              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\MetallManager.cs",
-              "RelativeToolTip": "Scripts\\MetallManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T09:24:29.906Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EnemyHealth.cs",
-              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\EnemyHealth.cs",
-              "RelativeDocumentMoniker": "Scripts\\EnemyHealth.cs",
-              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\EnemyHealth.cs",
-              "RelativeToolTip": "Scripts\\EnemyHealth.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T09:35:20.031Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Build.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\Build.cs",
               "RelativeDocumentMoniker": "Scripts\\Build.cs",
@@ -111,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "CoreHealth.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\CoreHealth.cs",
               "RelativeDocumentMoniker": "Scripts\\CoreHealth.cs",
@@ -123,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "PlayerMoving.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\PlayerMoving.cs",
               "RelativeDocumentMoniker": "Scripts\\PlayerMoving.cs",
@@ -135,7 +110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "PlayerShoot.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\PlayerShoot.cs",
               "RelativeDocumentMoniker": "Scripts\\PlayerShoot.cs",
@@ -147,7 +122,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "FreezeComponent.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\FreezeComponent.cs",
               "RelativeDocumentMoniker": "Scripts\\FreezeComponent.cs",
@@ -159,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ShootComponent.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\ShootComponent.cs",
               "RelativeDocumentMoniker": "Scripts\\ShootComponent.cs",
@@ -169,6 +144,56 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-16T18:44:02.937Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoveComponent.cs",
+              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\MoveComponent.cs",
+              "RelativeDocumentMoniker": "Scripts\\MoveComponent.cs",
+              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\MoveComponent.cs",
+              "RelativeToolTip": "Scripts\\MoveComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T18:43:23.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VisibilityComponent.cs",
+              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\VisibilityComponent.cs",
+              "RelativeDocumentMoniker": "Scripts\\VisibilityComponent.cs",
+              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\VisibilityComponent.cs",
+              "RelativeToolTip": "Scripts\\VisibilityComponent.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T18:44:11.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnemyHealth.cs",
+              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\EnemyHealth.cs",
+              "RelativeDocumentMoniker": "Scripts\\EnemyHealth.cs",
+              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\EnemyHealth.cs",
+              "RelativeToolTip": "Scripts\\EnemyHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:35:20.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MetallManager.cs",
+              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\MetallManager.cs",
+              "RelativeDocumentMoniker": "Scripts\\MetallManager.cs",
+              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\MetallManager.cs",
+              "RelativeToolTip": "Scripts\\MetallManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:24:29.906Z"
             },
             {
               "$type": "Document",
@@ -184,7 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "DoTComponent.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\DoTComponent.cs",
               "RelativeDocumentMoniker": "Scripts\\DoTComponent.cs",
@@ -196,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "DamagingObject.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\DamagingObject.cs",
               "RelativeDocumentMoniker": "Scripts\\DamagingObject.cs",
@@ -208,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Bullet.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\Bullet.cs",
               "RelativeDocumentMoniker": "Scripts\\Bullet.cs",
@@ -220,31 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "VisibilityComponent.cs",
-              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\VisibilityComponent.cs",
-              "RelativeDocumentMoniker": "Scripts\\VisibilityComponent.cs",
-              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\VisibilityComponent.cs",
-              "RelativeToolTip": "Scripts\\VisibilityComponent.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAIAwwCwAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-16T18:44:11.159Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "MoveComponent.cs",
-              "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\MoveComponent.cs",
-              "RelativeDocumentMoniker": "Scripts\\MoveComponent.cs",
-              "ToolTip": "C:\\ProgrammingBase\\practice-3\\Scripts\\MoveComponent.cs",
-              "RelativeToolTip": "Scripts\\MoveComponent.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-16T18:43:23.83Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "HealthComponent.cs",
               "DocumentMoniker": "C:\\ProgrammingBase\\practice-3\\Scripts\\HealthComponent.cs",
               "RelativeDocumentMoniker": "Scripts\\HealthComponent.cs",

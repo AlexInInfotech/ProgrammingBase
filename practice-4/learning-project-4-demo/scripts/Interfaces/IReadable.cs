@@ -3,6 +3,7 @@ using System;
 
 public interface IReadable : IInterectable
 {
-	void Open() { }
+    bool isOpen { get; }
+    void Open() { }
 	void Close() { }
 }

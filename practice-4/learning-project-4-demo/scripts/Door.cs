@@ -1,8 +1,9 @@
 using Godot;
 using System;
 [GlobalClass]
-public partial class Door : Node3D, IDamagable
+public partial class Door : Node3D, IDamagable, IInterectable
 {
+	[Export] public string hoverText { get; set; }= "Взаимодействовать с дверью";
     [Export] float health;
     [Export] AnimationPlayer animation;
 	bool isOpen = false;
