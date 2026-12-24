@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://v3c2r3v71c2l"]
+
+[ext_resource type="Script" uid="uid://lqjap5aet3jt" path="res://Scpripts/StateMachine.cs" id="1_tt7e2"]
+[ext_resource type="Script" uid="uid://raknmcysv47v" path="res://Scpripts/States/RetreatState.cs" id="2_6do27"]
+[ext_resource type="Script" uid="uid://bcx8g64a3lltm" path="res://Scpripts/States/AttackState.cs" id="3_rvmyp"]
+[ext_resource type="Script" uid="uid://b5h8r4niuc0jx" path="res://Scpripts/States/ChaseState.cs" id="4_2nxwx"]
+[ext_resource type="Script" uid="uid://dljuq305sgy4h" path="res://Scpripts/States/PatrolState.cs" id="5_52xpa"]
+[ext_resource type="Script" uid="uid://bmuktlun5vcep" path="res://Scpripts/States/RecoveryState.cs" id="6_jdgko"]
+[ext_resource type="Script" uid="uid://0uei1soscccs" path="res://Scpripts/MoveComponent.cs" id="7_rvmyp"]
+[ext_resource type="Script" uid="uid://bnnao5bdh5rl8" path="res://Scpripts/HealthComponent.cs" id="8_2nxwx"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8vrlf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0m6is"]
+albedo_color = Color(2.2234871, 0.46184668, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_1vivr"]
+material = SubResource("StandardMaterial3D_0m6is")
+
+[node name="Enemy" type="CharacterBody3D" unique_id=1389105697]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=794384812]
+shape = SubResource("CapsuleShape3D_8vrlf")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1574161811]
+mesh = SubResource("CapsuleMesh_1vivr")
+
+[node name="StateMachine" type="Node" parent="." unique_id=1140571248]
+script = ExtResource("1_tt7e2")
+
+[node name="PatrolState" type="Node" parent="StateMachine" unique_id=1983639440 node_paths=PackedStringArray("_exitState", "_patrolPoints", "_moveComp")]
+script = ExtResource("5_52xpa")
+_exitState = NodePath("../ChaseState")
+_patrolPoints = []
+_moveComp = NodePath("../../MoveComponent")
+metadata/_custom_type_script = "uid://dljuq305sgy4h"
+
+[node name="ChaseState" type="Node" parent="StateMachine" unique_id=59350056 node_paths=PackedStringArray("_attackState", "_patrolState", "_moveComp")]
+script = ExtResource("4_2nxwx")
+_attackState = NodePath("../AttackState")
+_patrolState = NodePath("../PatrolState")
+_moveComp = NodePath("../../MoveComponent")
+metadata/_custom_type_script = "uid://b5h8r4niuc0jx"
+
+[node name="AttackState" type="Node" parent="StateMachine" unique_id=854264965 node_paths=PackedStringArray("_chaseState", "_retreatState", "_healthComp")]
+script = ExtResource("3_rvmyp")
+_chaseState = NodePath("../ChaseState")
+_retreatState = NodePath("../RetreatState")
+_healthComp = NodePath("../../HealthComponent")
+metadata/_custom_type_script = "uid://bcx8g64a3lltm"
+
+[node name="RetreatState" type="Node" parent="StateMachine" unique_id=138146179 node_paths=PackedStringArray("_exitState", "_moveComp")]
+script = ExtResource("2_6do27")
+_exitState = NodePath("../RecoveryState")
+_moveComp = NodePath("../../MoveComponent")
+_retreatRadius = 4.0
+metadata/_custom_type_script = "uid://raknmcysv47v"
+
+[node name="RecoveryState" type="Node" parent="StateMachine" unique_id=1215772579 node_paths=PackedStringArray("_exitState", "_healthComp")]
+script = ExtResource("6_jdgko")
+_exitState = NodePath("../PatrolState")
+_healthComp = NodePath("../../HealthComponent")
+_healthPerSecond = 5.0
+metadata/_custom_type_script = "uid://bmuktlun5vcep"
+
+[node name="MoveComponent" type="Node" parent="." unique_id=897158415 node_paths=PackedStringArray("_body")]
+script = ExtResource("7_rvmyp")
+_body = NodePath("..")
+
+[node name="HealthComponent" type="Node" parent="." unique_id=1528167999]
+script = ExtResource("8_2nxwx")
+maxHealth = 30.0
+metadata/_custom_type_script = "uid://bnnao5bdh5rl8"
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1047760606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1184611, 0)
+font_size = 150
+
+[node name="Label3D2" type="Label3D" parent="." unique_id=545106107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0270567, 0)
+text = "health"
+font_size = 100
